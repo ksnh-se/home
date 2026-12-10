@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Körsällskapet Nordhallänningarna</title>
+  <meta name="description" content="Körsällskapet Nordhallänningarna – ideell förening för häst och vagn i Kungsbackatrakten. Träningar, tävlingar och evenemang inom sportkörning.">
+  <meta property="og:title" content="Körsällskapet Nordhallänningarna">
+  <meta property="og:description" content="Vi sysslar med den ädla konsten att köra häst och vagn. Träningar, tävlingar och evenemang i Kungsbackatrakten.">
+  <meta property="og:image" content="bilder/korning.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="bilder/ikon.png">
+  <link rel="apple-touch-icon" href="bilder/ikon.png">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+<!--
+  OBS! Texter, dokument, styrelse m.m. ändras i filen  innehall.js
+  – inte här. Se LÄS-MIG.md för instruktioner.
+-->
+
+<a class="hoppa" href="#om">Hoppa till innehållet</a>
+
+<header class="topp">
+  <div class="ram topp-rad">
+    <a class="marke" href="#start" aria-label="Körsällskapet Nordhallänningarna, till toppen">
+      <img src="bilder/logo.png" alt="" width="600" height="373">
+      <span>Körsällskapet<br>Nordhallänningarna</span>
+    </a>
+    <nav aria-label="Huvudmeny">
+      <a href="#om">Om klubben</a>
+      <a href="#aktuellt">Aktuellt</a>
+      <a href="#tavling" data-meny="tavling">Tävling</a>
+      <a href="#dokument">Dokument</a>
+      <a href="#lankar">Länkar</a>
+      <a href="#styrelse">Styrelse</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<div id="notis" class="notis" role="status" hidden></div>
+<div id="fel" class="fel" role="alert" hidden>
+  Innehållet kunde inte läsas in. Det beror troligen på ett skrivfel i filen
+  <code>innehall.js</code> – ångra den senaste ändringen eller se LÄS-MIG.
+</div>
+<noscript>
+  <div class="fel">Den här sidan behöver JavaScript för att visa sitt innehåll.
+  Kontakta oss på <a href="mailto:info@ksnh.se">info@ksnh.se</a>.</div>
+</noscript>
+
+<main id="start">
+
+  <section class="hjalte">
+    <div class="ram hjalte-rad">
+      <div class="hjalte-text">
+        <p class="overrad">Sportkörning i Kungsbackatrakten</p>
+        <h1>Körsällskapet Nordhallänningarna</h1>
+        <p class="ingress" id="ingress"></p>
+        <p class="knappar">
+          <a class="knapp" href="#medlem">Bli medlem</a>
+          <a class="knapp knapp-ljus" id="fb-knapp" href="#aktuellt" rel="noopener">Följ oss på Facebook</a>
+        </p>
+      </div>
+      <figure class="hjalte-bild">
+        <img src="bilder/korning.jpg" width="960" height="720"
+             alt="Medlemmar med fyra ekipage – ponnyer och hästar förspända vagnar – samlade på en grusväg i vårgrönska.">
+      </figure>
+    </div>
+  </section>
+
+  <section id="om" class="avsnitt">
+    <div class="ram tva-kolumner">
+      <div class="om-rad">
+        <img class="om-logga" src="bilder/logo.png" width="600" height="373"
+             alt="Körsällskapet Nordhallänningarnas logotyp: ett hästhuvud i ett vagnshjul mellan två vagnslyktor.">
+        <div>
+          <h2>Om klubben</h2>
+          <div id="om-text" class="brodtext"></div>
+        </div>
+      </div>
+      <aside id="medlem" class="kort medlemskort" aria-labelledby="medlem-rubrik">
+        <h3 id="medlem-rubrik">Medlemskap</h3>
+        <div id="medlem-innehall"></div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="aktuellt" class="avsnitt avsnitt-ton">
+    <div class="ram tva-kolumner">
+      <div>
+        <h2>Aktuellt</h2>
+        <div class="brodtext">
+          <p>Nyheter, inbjudningar till träningar och tävlingar samt bilder från
+          våra evenemang lägger vi ut på Facebook. Du kan läsa flödet här utan
+          att ha ett eget Facebook-konto.</p>
+          <p class="liten">Flödet hämtas direkt från Facebook, som kan lagra
+          kakor i din webbläsare. I övrigt använder ksnh.se inga kakor.</p>
+          <p><a class="knapp" id="fb-lank" href="#" target="_blank" rel="noopener">Öppna vår Facebook-sida</a></p>
+        </div>
+      </div>
+      <div class="fb-ruta" id="fb-ruta"></div>
+    </div>
+  </section>
+
+  <section id="tavling" class="avsnitt">
+    <div class="ram">
+      <h2 id="tavling-rubrik">Tävling</h2>
+      <div class="tva-kolumner tavling-rad">
+        <figure class="skiss" id="tavling-bild"></figure>
+        <div id="tavling-punkter" class="punkter"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dokument" class="avsnitt avsnitt-ton">
+    <div class="ram">
+      <h2>Dokument</h2>
+      <div id="dokument-lista" class="rutnat"></div>
+    </div>
+  </section>
+
+  <section id="lankar" class="avsnitt">
+    <div class="ram">
+      <h2>Länkar</h2>
+      <ul id="lank-lista" class="lanklista"></ul>
+    </div>
+  </section>
+
+  <section id="styrelse" class="avsnitt avsnitt-ton">
+    <div class="ram">
+      <h2>Styrelse</h2>
+      <ul id="styrelse-lista" class="personer"></ul>
+      <h3 class="underrubrik">Övriga förtroendevalda</h3>
+      <ul id="ovriga-lista" class="personer"></ul>
+    </div>
+  </section>
+
+</main>
+
+<footer id="kontakt" class="fot">
+  <div class="ram fot-rad">
+    <div>
+      <h2>Kontakt</h2>
+      <address id="kontakt-adress"></address>
+    </div>
+    <div>
+      <h3>Hör av dig</h3>
+      <p id="kontakt-satt"></p>
+    </div>
+    <div>
+      <h3>Betalning</h3>
+      <p id="kontakt-betalning"></p>
+    </div>
+  </div>
+  <div class="ram fot-slut">
+    <span id="fot-org"></span>
+  </div>
+</footer>
+
+<script src="innehall.js"></script>
+<script src="sidan.js"></script>
+</body>
+</html>
